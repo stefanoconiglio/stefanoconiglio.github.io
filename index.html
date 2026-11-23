@@ -1,0 +1,101 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stefano Coniglio</title>
+  <meta name="description" content="Stefano Coniglio — Associate Professor of Computer Science and Rector&#x27;s Delegate for Artificial Intelligence, University of Bergamo. Research in AI, machine learning, and mathematical optimization.">
+  <link rel="canonical" href="https://stefanoconiglio.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stefano Coniglio">
+  <meta property="og:title" content="Stefano Coniglio">
+  <meta property="og:description" content="Stefano Coniglio — Associate Professor of Computer Science and Rector&#x27;s Delegate for Artificial Intelligence, University of Bergamo. Research in AI, machine learning, and mathematical optimization.">
+  <meta property="og:url" content="https://stefanoconiglio.github.io/">
+  <meta property="og:image" content="https://stefanoconiglio.github.io/coniglio-dse-edt.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>(function(d){d.classList.add('js');var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t})(document.documentElement);</script>
+  <script src="site.js?v=20261102a" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261102a">
+</head>
+<body>
+  <nav class="topnav">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <ul id="site-nav">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="group.html">Research Group</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="talks.html">Research Talks</a></li>
+      <li><a href="engagement.html">Public Engagement</a></li>
+      <li><a href="training.html">Professional Training</a></li>
+      <li><a href="news.html">In the Press</a></li>
+    </ul>
+  </nav>
+
+  <div class="layout">
+    {% include sidebar.html %}
+
+    <main class="content">
+      <h2 class="section-label">About</h2>
+
+      <p>
+        I am an Associate Professor of Computer Science at the
+        <a href="https://www.unibg.it/">University of Bergamo</a>, where I also serve as
+        Rector's Delegate for Artificial Intelligence. I earned my BSc, MSc, and PhD in
+        Information Technology from Politecnico di Milano (PhD 2011, advisor: Prof. E. Amaldi),
+        then held postdoctoral and faculty positions at Politecnico di Milano, RWTH Aachen
+        University, and the University of Southampton — where I was Lecturer and then Associate
+        Professor of Operational Research (2016–2022) — before returning to Italy in 2022. I
+        was a Fellow of the Alan Turing Institute (2021–2023).
+      </p>
+
+      <p>
+        My research focuses on artificial intelligence, machine learning, and mathematical
+        optimization for decision support. On the methods side, I work on combinatorial and
+        bilevel optimization (mixed-integer programming, cutting-plane and column-generation
+        methods) and, more recently, on graph and hypergraph neural networks. Application domains
+        include energy systems, algorithmic game theory, and deep learning. I was co-investigator
+        of the <strong>HEXAGON</strong> project (PRIN-PNRR, EU Next Generation EU). I co-designed
+        the interdepartmental <strong>AI for Sustainable Futures (AI4SF)</strong> PhD programme,
+        where I serve on the doctoral board and coordinate the curriculum
+        <strong>"Participatory development of AI models, methods and applications"</strong>.
+        I have authored more than 60 scientific publications.
+      </p>
+
+      <p>
+        In addition to my Rector's delegation, I am a member of the University of Bergamo's
+        Interdepartmental Working Group on Artificial Intelligence and of the Scientific and
+        Technical Committee of <strong>RAISE — Research Centre for Responsible Artificial
+        Intelligence, Society and Ethics</strong>. I am also a member of the <strong>ELLIS
+        Society</strong> (ELLIS Unit Milan) and of the <strong>Unione Matematica Italiana
+        (UMI)</strong>.
+      </p>
+
+      <p>
+        I serve as Associate Editor of the <em>Asia-Pacific Journal of Operational Research</em>
+        and hold the Italian National Scientific Qualification (ASN) as Full Professor in
+        Operations Research. I welcome collaboration in AI, machine learning, optimization, and
+        the responsible adoption of intelligent technologies.
+      </p>
+
+      <p class="more"><a href="career.html">Career: appointments, roles, teaching, and education →</a></p>
+    </main>
+
+    {% include news.html %}
+  </div>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Stefano Coniglio</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
