@@ -8,3 +8,4 @@
 *.bbl
 *.blg
 build/
+build_byproducts/
