@@ -1,0 +1,4 @@
+# Files that are not part of the website. README.md mentions Liquid tags in prose,
+# which breaks the Jekyll build if GitHub Pages renders it.
+exclude:
+  - README.md
